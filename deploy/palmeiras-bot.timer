@@ -1,0 +1,13 @@
+[Unit]
+Description=Roda o bot Palmeiras em Numeros 2.0 duas vezes por dia
+
+[Timer]
+# 09:00 e 20:00 no horario do sistema (configure o fuso do servidor para America/Sao_Paulo
+# ou ajuste os horarios abaixo de acordo)
+OnCalendar=*-*-* 09:00:00
+OnCalendar=*-*-* 20:00:00
+Persistent=true
+Unit=palmeiras-bot.service
+
+[Install]
+WantedBy=timers.target

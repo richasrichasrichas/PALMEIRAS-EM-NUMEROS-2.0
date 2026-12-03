@@ -1,0 +1,15 @@
+[Unit]
+Description=Palmeiras em Numeros 2.0 - execucao do bot (oneshot)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+# Ajuste os caminhos abaixo para onde o repo foi clonado no VPS
+WorkingDirectory=/opt/palmeiras-em-numeros/CODE
+ExecStart=/opt/palmeiras-em-numeros/.venv/bin/python main.py
+User=palmeiras
+Group=palmeiras
+
+[Install]
+WantedBy=multi-user.target
